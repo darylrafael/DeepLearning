@@ -1,0 +1,7 @@
+participant_id,role,task1_pass,task2_pass,task3_pass,q1,q2,q3,q4,q5,q6,q7,q8,q9,q10,notes
+P01,Mahasiswa,,,,, , , , , , , , , ,Contoh pengisian: isi 1/0 di task1..3 dan 1..5 di q1..q10
+P02,Mahasiswa,,,,,,,,,,,,,,,
+P03,Mahasiswa,,,,,,,,,,,,,,,
+P04,Mahasiswa,,,,,,,,,,,,,,,
+P05,Asisten Lab,,,,,,,,,,,,,,,
+P06,Asisten Lab,,,,,,,,,,,,,,,

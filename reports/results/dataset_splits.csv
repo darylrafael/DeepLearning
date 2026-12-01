@@ -1,0 +1,4 @@
+category,train_fit_85pct,val_nominal_15pct,test_total,test_good,test_defect,defect_prevalence_pct
+bottle,178,31,83,20,63,75.9
+tile,196,34,117,33,84,71.79
+screw,272,48,160,41,119,74.38

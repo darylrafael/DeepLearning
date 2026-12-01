@@ -1,0 +1,7 @@
+model,total_params,trainable_params
+CAE (z=32),1644451,1644451
+CAE (z=64),1906691,1906691
+CAE (z=128),2431171,2431171
+"PaDiM (ResNet-18, frozen)",2782784,0
+"PatchCore (ResNet-18, frozen)",2782784,0
+"One-Class SVM (ResNet-18 GAP, frozen)",11176512,0

@@ -1,0 +1,49 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model weights (>100 MB exceeds GitHub file limit)
+data/checkpoints/*.pt
+data/checkpoints/*.pth
+data/checkpoints/*.joblib
+
+# Large raw archives and temporary test renders
+*.zip
+.DS_Store
+reports/id_page_*.png
+reports/id_final_page_*.png
+reports/page_*.png
+reports/progress_preview_p*.png
+reports/test_font.*
+reports/test_natural_flow.pdf
+reports/crop_sec5.png
+
+# Legacy project planning / proposal drafts (kept locally, excluded from public repo)
+MASTER_EXECUTION_GUIDE.md
+PROJECT_FOUNDATION.md
+PROJECT_PROPOSAL_WEEK6.md
+TOPIC_EVALUATION.md
+notebooks/train_colab.ipynb
+notebooks/train_colab_from_kaggle.ipynb
+notebooks/train_full_benchmark.ipynb
+notebooks/train_notebook.ipynb
+notebooks/train_tile_benchmark.ipynb
+reports/FINAL_REPORT_DRAFT.md
+reports/VIDEO_DEMO_SCRIPT.md
+reports/GSLC_FINAL_PROJECT_PROPOSAL.md
+reports/GSLC_Final_Project_Proposal.pdf
+reports/GSLC_Final_Project_Proposal_ID.pdf
+reports/GSLC_PROPOSAL_INDONESIA.md
+reports/generate_binus_proposal_id.py
+reports/generate_proposal_pdf.py
+reports/assets/preview/
+reports/assets/fig1_loss_convergence.png
+reports/assets/fig2_roc_curves.png
+reports/assets/fig3_error_distribution.png
+reports/assets/fig4_qualitative_heatmaps.png
+reports/assets/metrics_table.csv
+reports/assets/tile_metrics.csv
